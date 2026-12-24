@@ -1,9 +1,21 @@
 # Group Order Split
 
-Write one sentence here that describes your product.
+## About
 
-How to use it:
+Group Order Split helps friends who order together from an online store check that their order meets the rules and split the delivery cost equally.
 
-How to add a change:
+## How to use it
 
-Team:
+1. Start a group order with 2 to 6 people and a total of at least 100 SAR.
+2. Check what each person pays: her own items plus an equal part of the delivery cost.
+3. If someone leaves, check the order status. A total below 100 SAR puts the order on hold.
+
+## How to add a change
+
+1. Create your own branch from an issue and make your change there.
+2. Open a pull request, fill in the template, and link the issue.
+3. Ask a teammate to review and approve it before it is merged. Never merge your own pull request.
+
+## Team
+
+To be added: 4 names and roles.
