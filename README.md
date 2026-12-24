@@ -17,5 +17,7 @@ Group Order Split helps friends who order together from an online store check th
 3. Ask a teammate to review and approve it before it is merged. Never merge your own pull request.
 
 ## Team
-
-To be added: 4 names and roles.
+1- Cady alhaiyaf - Product Owner 
+2- Fedaa alali - QA Engineer
+3- Sara alahmed - QA Tester
+3- Lana Manshi - Software Developer
